@@ -33,9 +33,7 @@ jobs:
           cache: gradle
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v4
-        with:
-          packages: ''
+        run: echo "Using pre-installed Android SDK"
 
       - name: Cache Gradle dependencies
         uses: actions/cache@v4
